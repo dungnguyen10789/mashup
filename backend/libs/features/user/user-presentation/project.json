@@ -1,0 +1,21 @@
+{
+  "name": "user-presentation",
+  "$schema": "../../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/features/user/user-presentation/src",
+  "projectType": "library",
+  "tags": ["scope:auth", "layer:presentation"],
+  "targets": {
+    "build": {
+      "executor": "@nx/esbuild:esbuild",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/features/user/user-presentation",
+        "main": "libs/features/user/user-presentation/src/index.ts",
+        "tsConfig": "libs/features/user/user-presentation/tsconfig.lib.json",
+        "assets": ["libs/features/user/user-presentation/*.md"],
+        "format": ["cjs"],
+        "generatePackageJson": true
+      }
+    }
+  }
+}

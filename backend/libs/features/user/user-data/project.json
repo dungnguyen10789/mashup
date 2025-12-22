@@ -1,0 +1,21 @@
+{
+  "name": "user-data",
+  "$schema": "../../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/features/user/user-data/src",
+  "projectType": "library",
+  "tags": ["scope:auth", "layer:data"],
+  "targets": {
+    "build": {
+      "executor": "@nx/esbuild:esbuild",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/features/user/user-data",
+        "main": "libs/features/user/user-data/src/index.ts",
+        "tsConfig": "libs/features/user/user-data/tsconfig.lib.json",
+        "assets": ["libs/features/user/user-data/*.md"],
+        "format": ["cjs"],
+        "generatePackageJson": true
+      }
+    }
+  }
+}

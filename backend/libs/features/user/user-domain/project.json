@@ -1,0 +1,21 @@
+{
+  "name": "user-domain",
+  "$schema": "../../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/features/user/user-domain/src",
+  "projectType": "library",
+  "tags": ["scope:auth", "layer:domain"],
+  "targets": {
+    "build": {
+      "executor": "@nx/esbuild:esbuild",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/features/user/user-domain",
+        "main": "libs/features/user/user-domain/src/index.ts",
+        "tsConfig": "libs/features/user/user-domain/tsconfig.lib.json",
+        "assets": ["libs/features/user/user-domain/*.md"],
+        "format": ["cjs"],
+        "generatePackageJson": true
+      }
+    }
+  }
+}
