@@ -1,9 +1,0 @@
-{
-  "license": "MIT",
-  "scripts": {
-    "icons": "node devtools/icon-pipeline/generator/export-all-icons.js",
-    "test-noti": "cd devtools/firebase/messaging && ./send-test-notification.sh",
-    "tree-ios": "python3 ./devtools/tree-graph/ios.py",
-    "lint-ios": "swiftlint --config ./mobile/ios/Mashup/.swiftlint.yaml"
-  }
-}

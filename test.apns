@@ -1,9 +1,0 @@
-{
-    "Simulator Target Bundle": "bundle.id.cua.ban",
-    "aps": {
-        "alert": "Tin nhắn mới",
-        "badge": 1,
-        "sound": "default"
-    },
-    "link": "mashup://chats/123"
-}
