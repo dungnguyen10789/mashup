@@ -1,0 +1,21 @@
+{
+  "name": "auth-data",
+  "$schema": "../../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/features/auth/auth-data/src",
+  "projectType": "library",
+  "tags": ["scope:auth", "layer:data"],
+  "targets": {
+    "build": {
+      "executor": "@nx/esbuild:esbuild",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/features/auth/auth-data",
+        "main": "libs/features/auth/auth-data/src/index.ts",
+        "tsConfig": "libs/features/auth/auth-data/tsconfig.lib.json",
+        "assets": ["libs/features/auth/auth-data/*.md"],
+        "format": ["cjs"],
+        "generatePackageJson": true
+      }
+    }
+  }
+}

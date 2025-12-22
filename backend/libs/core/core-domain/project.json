@@ -1,0 +1,21 @@
+{
+  "name": "core-domain",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/core/core-domain/src",
+  "projectType": "library",
+  "tags": ["scope:core", "layer:domain"],
+  "targets": {
+    "build": {
+      "executor": "@nx/esbuild:esbuild",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/core/core-domain",
+        "main": "libs/core/core-domain/src/index.ts",
+        "tsConfig": "libs/core/core-domain/tsconfig.lib.json",
+        "assets": ["libs/core/core-domain/*.md"],
+        "format": ["cjs"],
+        "generatePackageJson": true
+      }
+    }
+  }
+}

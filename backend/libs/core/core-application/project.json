@@ -1,0 +1,21 @@
+{
+  "name": "core-application",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/core/core-application/src",
+  "projectType": "library",
+  "tags": ["scope:core", "layer:application"],
+  "targets": {
+    "build": {
+      "executor": "@nx/esbuild:esbuild",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/core/core-application",
+        "main": "libs/core/core-application/src/index.ts",
+        "tsConfig": "libs/core/core-application/tsconfig.lib.json",
+        "assets": ["libs/core/core-application/*.md"],
+        "format": ["cjs"],
+        "generatePackageJson": true
+      }
+    }
+  }
+}

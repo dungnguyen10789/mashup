@@ -1,0 +1,21 @@
+{
+  "name": "core-infra",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/core/core-infra/src",
+  "projectType": "library",
+  "tags": ["scope:core", "layer:infra"],
+  "targets": {
+    "build": {
+      "executor": "@nx/esbuild:esbuild",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/core/core-infra",
+        "main": "libs/core/core-infra/src/index.ts",
+        "tsConfig": "libs/core/core-infra/tsconfig.lib.json",
+        "assets": ["libs/core/core-infra/*.md"],
+        "format": ["cjs"],
+        "generatePackageJson": true
+      }
+    }
+  }
+}

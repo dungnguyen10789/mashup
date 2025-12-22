@@ -1,0 +1,33 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "core-application": ["libs/core/core-application/src/index.ts"],
+      "core-domain": ["libs/core/core-domain/src/index.ts"],
+      "core-infra": ["libs/core/core-infra/src/index.ts"],
+      "core-presentation": ["libs/core/core-presentation/src/index.ts"],
+      "auth-presentation": [
+        "libs/features/auth/auth-presentation/src/index.ts"
+      ],
+      "auth-domain": ["libs/features/auth/auth-domain/src/index.ts"],
+      "auth-data": ["libs/features/auth/auth-data/src/index.ts"],
+      "user-data": ["libs/features/user/user-data/src/index.ts"],
+      "user-domain": ["libs/features/user/user-domain/src/index.ts"],
+      "user-presentation": ["libs/features/user/user-presentation/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}

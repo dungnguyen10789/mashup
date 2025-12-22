@@ -1,0 +1,21 @@
+{
+  "name": "core-presentation",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/core/core-presentation/src",
+  "projectType": "library",
+  "tags": ["scope:core", "layer:presentation"],
+  "targets": {
+    "build": {
+      "executor": "@nx/esbuild:esbuild",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/core/core-presentation",
+        "main": "libs/core/core-presentation/src/index.ts",
+        "tsConfig": "libs/core/core-presentation/tsconfig.lib.json",
+        "assets": ["libs/core/core-presentation/*.md"],
+        "format": ["cjs"],
+        "generatePackageJson": true
+      }
+    }
+  }
+}
