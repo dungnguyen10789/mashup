@@ -135,6 +135,141 @@
         "implicitDependencies": []
       }
     },
+    "user-presentation": {
+      "name": "user-presentation",
+      "type": "lib",
+      "data": {
+        "root": "libs/features/user/user-presentation",
+        "targets": {
+          "lint": {
+            "cache": true,
+            "options": {
+              "cwd": "libs/features/user/user-presentation",
+              "command": "eslint ."
+            },
+            "inputs": [
+              "default",
+              "^default",
+              "{workspaceRoot}/eslint.config.mjs",
+              "{workspaceRoot}/libs/features/user/user-presentation/eslint.config.mjs",
+              "{workspaceRoot}/tools/eslint-rules/**/*",
+              {
+                "externalDependencies": [
+                  "eslint"
+                ]
+              }
+            ],
+            "outputs": [
+              "{options.outputFile}"
+            ],
+            "metadata": {
+              "technologies": [
+                "eslint"
+              ],
+              "description": "Runs ESLint on project",
+              "help": {
+                "command": "pnpm exec eslint --help",
+                "example": {
+                  "options": {
+                    "max-warnings": 0
+                  }
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "test": {
+            "options": {
+              "cwd": "libs/features/user/user-presentation",
+              "env": {
+                "TS_NODE_COMPILER_OPTIONS": "{\"moduleResolution\":\"node10\",\"module\":\"commonjs\",\"customConditions\":null}"
+              },
+              "command": "jest"
+            },
+            "metadata": {
+              "technologies": [
+                "jest"
+              ],
+              "description": "Run Jest Tests",
+              "help": {
+                "command": "pnpm exec jest --help",
+                "example": {
+                  "options": {
+                    "coverage": true
+                  }
+                }
+              }
+            },
+            "cache": true,
+            "inputs": [
+              "default",
+              "^default",
+              "{workspaceRoot}/jest.preset.js",
+              {
+                "externalDependencies": [
+                  "jest"
+                ]
+              }
+            ],
+            "outputs": [
+              "{workspaceRoot}/coverage/libs/features/user/user-presentation"
+            ],
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          },
+          "build": {
+            "executor": "@nx/esbuild:esbuild",
+            "outputs": [
+              "{options.outputPath}"
+            ],
+            "options": {
+              "outputPath": "dist/libs/features/user/user-presentation",
+              "main": "libs/features/user/user-presentation/src/index.ts",
+              "tsConfig": "libs/features/user/user-presentation/tsconfig.lib.json",
+              "assets": [
+                "libs/features/user/user-presentation/*.md"
+              ],
+              "format": [
+                "cjs"
+              ],
+              "generatePackageJson": true
+            },
+            "configurations": {},
+            "parallelism": true,
+            "cache": true,
+            "dependsOn": [
+              "^build"
+            ],
+            "inputs": [
+              "default",
+              "^default"
+            ]
+          }
+        },
+        "name": "user-presentation",
+        "tags": [
+          "npm:private",
+          "scope:auth",
+          "layer:presentation"
+        ],
+        "metadata": {
+          "targetGroups": {},
+          "js": {
+            "packageName": "user-presentation",
+            "packageVersion": "0.0.1",
+            "packageMain": "./index.cjs",
+            "isInPackageManagerWorkspaces": false
+          }
+        },
+        "$schema": "../../../../node_modules/nx/schemas/project-schema.json",
+        "sourceRoot": "libs/features/user/user-presentation/src",
+        "projectType": "library",
+        "implicitDependencies": []
+      }
+    },
     "auth-domain": {
       "name": "auth-domain",
       "type": "lib",
@@ -943,6 +1078,56 @@
         "sourceRoot": "libs/core/core-application/src",
         "projectType": "library",
         "implicitDependencies": []
+      }
+    },
+    "nx-cloud-client-bundle": {
+      "name": "nx-cloud-client-bundle",
+      "type": "lib",
+      "data": {
+        "root": ".nx/cache/cloud/2512.22.1",
+        "targets": {
+          "lint": {
+            "cache": true,
+            "options": {
+              "cwd": ".nx/cache/cloud/2512.22.1",
+              "command": "eslint ."
+            },
+            "inputs": [
+              "default",
+              "^default",
+              "{workspaceRoot}/eslint.config.mjs",
+              "{workspaceRoot}/tools/eslint-rules/**/*",
+              {
+                "externalDependencies": [
+                  "eslint"
+                ]
+              }
+            ],
+            "outputs": [
+              "{options.outputFile}"
+            ],
+            "metadata": {
+              "technologies": [
+                "eslint"
+              ],
+              "description": "Runs ESLint on project",
+              "help": {
+                "command": "pnpm exec eslint --help",
+                "example": {
+                  "options": {
+                    "max-warnings": 0
+                  }
+                }
+              }
+            },
+            "executor": "nx:run-commands",
+            "configurations": {},
+            "parallelism": true
+          }
+        },
+        "name": "nx-cloud-client-bundle",
+        "implicitDependencies": [],
+        "tags": []
       }
     },
     "core-domain": {
@@ -12199,11 +12384,23 @@
         "type": "dynamic"
       }
     ],
+    "user-presentation": [
+      {
+        "source": "user-presentation",
+        "target": "npm:jsonc-eslint-parser",
+        "type": "dynamic"
+      }
+    ],
     "auth-domain": [
       {
         "source": "auth-domain",
         "target": "npm:jsonc-eslint-parser",
         "type": "dynamic"
+      },
+      {
+        "source": "auth-domain",
+        "target": "core-application",
+        "type": "static"
       }
     ],
     "user-domain": [
@@ -12211,6 +12408,11 @@
         "source": "user-domain",
         "target": "npm:jsonc-eslint-parser",
         "type": "dynamic"
+      },
+      {
+        "source": "user-domain",
+        "target": "core-domain",
+        "type": "static"
       }
     ],
     "auth-data": [
@@ -12239,6 +12441,53 @@
         "source": "core-application",
         "target": "npm:jsonc-eslint-parser",
         "type": "dynamic"
+      }
+    ],
+    "nx-cloud-client-bundle": [
+      {
+        "source": "nx-cloud-client-bundle",
+        "target": "npm:resolve",
+        "type": "dynamic"
+      },
+      {
+        "source": "nx-cloud-client-bundle",
+        "target": "npm:axios",
+        "type": "static"
+      },
+      {
+        "source": "nx-cloud-client-bundle",
+        "target": "npm:enquirer",
+        "type": "static"
+      },
+      {
+        "source": "nx-cloud-client-bundle",
+        "target": "npm:dotenv",
+        "type": "static"
+      },
+      {
+        "source": "nx-cloud-client-bundle",
+        "target": "npm:node-machine-id",
+        "type": "static"
+      },
+      {
+        "source": "nx-cloud-client-bundle",
+        "target": "npm:strip-json-comments",
+        "type": "static"
+      },
+      {
+        "source": "nx-cloud-client-bundle",
+        "target": "npm:chalk",
+        "type": "static"
+      },
+      {
+        "source": "nx-cloud-client-bundle",
+        "target": "npm:yargs-parser",
+        "type": "static"
+      },
+      {
+        "source": "nx-cloud-client-bundle",
+        "target": "npm:fs-extra",
+        "type": "static"
       }
     ],
     "core-domain": [
@@ -26523,5 +26772,5 @@
   },
   "version": "6.0",
   "errors": [],
-  "computedAt": 1766417197443
+  "computedAt": 1766420730207
 }

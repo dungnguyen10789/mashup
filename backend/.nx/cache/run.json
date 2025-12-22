@@ -1,8 +1,8 @@
 {
   "run": {
     "command": "nx serve api-gateway",
-    "startTime": "2025-12-22T13:11:25.638Z",
-    "endTime": "2025-12-22T13:17:56.524Z",
+    "startTime": "2025-12-22T16:25:25.079Z",
+    "endTime": "2025-12-22T16:25:44.330Z",
     "inner": false
   },
   "tasks": [
@@ -10,9 +10,9 @@
       "taskId": "api-gateway:build",
       "target": "build",
       "projectName": "api-gateway",
-      "hash": "17988961977929662657",
-      "startTime": "2025-12-22T13:11:25.868Z",
-      "endTime": "2025-12-22T13:11:29.047Z",
+      "hash": "8993469639241654299",
+      "startTime": "2025-12-22T16:25:25.344Z",
+      "endTime": "2025-12-22T16:25:29.360Z",
       "params": "",
       "cacheStatus": "cache-miss",
       "status": 0

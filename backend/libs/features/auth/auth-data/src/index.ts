@@ -1,1 +1,2 @@
-export * from './lib/auth-data';
+export * from './lib/repository';
+export * from './lib/service';

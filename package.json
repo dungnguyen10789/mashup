@@ -1,0 +1,6 @@
+{
+  "name": "root",
+  "scripts": {
+    "dev": "cd ./backend && nx serve api-gateway"
+  }
+}

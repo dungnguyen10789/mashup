@@ -2,32 +2,35 @@
   "version": "6.0",
   "nxVersion": "22.3.3",
   "pathMappings": {
-    "core-application": [
+    "@core-application": [
       "libs/core/core-application/src/index.ts"
     ],
-    "core-domain": [
+    "@core-domain": [
       "libs/core/core-domain/src/index.ts"
     ],
-    "core-infra": [
+    "@core-infra": [
       "libs/core/core-infra/src/index.ts"
     ],
-    "core-presentation": [
+    "@core-presentation": [
       "libs/core/core-presentation/src/index.ts"
     ],
-    "auth-presentation": [
+    "@auth-presentation": [
       "libs/features/auth/auth-presentation/src/index.ts"
     ],
-    "auth-domain": [
+    "@auth-domain": [
       "libs/features/auth/auth-domain/src/index.ts"
     ],
-    "auth-data": [
+    "@auth-data": [
       "libs/features/auth/auth-data/src/index.ts"
     ],
-    "user-data": [
+    "@user-data": [
       "libs/features/user/user-data/src/index.ts"
     ],
-    "user-domain": [
+    "@user-domain": [
       "libs/features/user/user-domain/src/index.ts"
+    ],
+    "@user-presentation": [
+      "libs/features/user/user-presentation/src/index.ts"
     ]
   },
   "nxJsonPlugins": [
@@ -58,13 +61,13 @@
   "fileMap": {
     "nonProjectFiles": [],
     "projectFileMap": {
-      "core-application": [
+      "core-infra": [
         {
-          "file": "libs/core/core-application/README.md",
-          "hash": "6997262312396806267"
+          "file": "libs/core/core-infra/README.md",
+          "hash": "17232539776690414449"
         },
         {
-          "file": "libs/core/core-application/eslint.config.mjs",
+          "file": "libs/core/core-infra/eslint.config.mjs",
           "hash": "13077732461255121335",
           "deps": [
             [
@@ -74,195 +77,55 @@
           ]
         },
         {
-          "file": "libs/core/core-application/jest.config.cts",
-          "hash": "13983424385312563289"
+          "file": "libs/core/core-infra/jest.config.cts",
+          "hash": "2741216860719881852"
         },
         {
-          "file": "libs/core/core-application/package.json",
-          "hash": "1273651375074975844"
+          "file": "libs/core/core-infra/package.json",
+          "hash": "922624168840535575"
         },
         {
-          "file": "libs/core/core-application/project.json",
-          "hash": "15095500743050242456"
+          "file": "libs/core/core-infra/project.json",
+          "hash": "200441266504960449"
         },
         {
-          "file": "libs/core/core-application/src/index.ts",
-          "hash": "11846537001233016764"
+          "file": "libs/core/core-infra/src/index.ts",
+          "hash": "17949689163822373562"
         },
         {
-          "file": "libs/core/core-application/src/lib/core-application.spec.ts",
-          "hash": "11725203713226388298"
+          "file": "libs/core/core-infra/src/lib/config/index.ts",
+          "hash": "14398221059551733588"
         },
         {
-          "file": "libs/core/core-application/src/lib/core-application.ts",
-          "hash": "6116238525201401692"
+          "file": "libs/core/core-infra/src/lib/database/index.ts",
+          "hash": "14398221059551733588"
         },
         {
-          "file": "libs/core/core-application/tsconfig.json",
+          "file": "libs/core/core-infra/src/lib/hash/index.ts",
+          "hash": "14398221059551733588"
+        },
+        {
+          "file": "libs/core/core-infra/src/lib/index.ts",
+          "hash": "5787801356741459330"
+        },
+        {
+          "file": "libs/core/core-infra/src/lib/logging/index.ts",
+          "hash": "14398221059551733588"
+        },
+        {
+          "file": "libs/core/core-infra/src/lib/monitoring/index.ts",
+          "hash": "14398221059551733588"
+        },
+        {
+          "file": "libs/core/core-infra/tsconfig.json",
           "hash": "9505886339790543345"
         },
         {
-          "file": "libs/core/core-application/tsconfig.lib.json",
+          "file": "libs/core/core-infra/tsconfig.lib.json",
           "hash": "12703045691091751756"
         },
         {
-          "file": "libs/core/core-application/tsconfig.spec.json",
-          "hash": "8313901627687878027"
-        }
-      ],
-      "core-domain": [
-        {
-          "file": "libs/core/core-domain/README.md",
-          "hash": "7136361330093239997"
-        },
-        {
-          "file": "libs/core/core-domain/eslint.config.mjs",
-          "hash": "13077732461255121335",
-          "deps": [
-            [
-              "npm:jsonc-eslint-parser",
-              "dynamic"
-            ]
-          ]
-        },
-        {
-          "file": "libs/core/core-domain/jest.config.cts",
-          "hash": "9898175222968695469"
-        },
-        {
-          "file": "libs/core/core-domain/package.json",
-          "hash": "6285377744369852712"
-        },
-        {
-          "file": "libs/core/core-domain/project.json",
-          "hash": "16513866697267916442"
-        },
-        {
-          "file": "libs/core/core-domain/src/index.ts",
-          "hash": "12607102060576714125"
-        },
-        {
-          "file": "libs/core/core-domain/src/lib/core-domain.spec.ts",
-          "hash": "15456763085453304217"
-        },
-        {
-          "file": "libs/core/core-domain/src/lib/core-domain.ts",
-          "hash": "1290962289396751372"
-        },
-        {
-          "file": "libs/core/core-domain/tsconfig.json",
-          "hash": "9505886339790543345"
-        },
-        {
-          "file": "libs/core/core-domain/tsconfig.lib.json",
-          "hash": "12703045691091751756"
-        },
-        {
-          "file": "libs/core/core-domain/tsconfig.spec.json",
-          "hash": "8313901627687878027"
-        }
-      ],
-      "auth-domain": [
-        {
-          "file": "libs/features/auth/auth-domain/README.md",
-          "hash": "9862387123540394343"
-        },
-        {
-          "file": "libs/features/auth/auth-domain/eslint.config.mjs",
-          "hash": "13414854069112035255",
-          "deps": [
-            [
-              "npm:jsonc-eslint-parser",
-              "dynamic"
-            ]
-          ]
-        },
-        {
-          "file": "libs/features/auth/auth-domain/jest.config.cts",
-          "hash": "17702923656579297762"
-        },
-        {
-          "file": "libs/features/auth/auth-domain/package.json",
-          "hash": "12786347343765927446"
-        },
-        {
-          "file": "libs/features/auth/auth-domain/project.json",
-          "hash": "11718043669215817633"
-        },
-        {
-          "file": "libs/features/auth/auth-domain/src/index.ts",
-          "hash": "10601544904572626253"
-        },
-        {
-          "file": "libs/features/auth/auth-domain/src/lib/auth-domain.spec.ts",
-          "hash": "7790589544787670028"
-        },
-        {
-          "file": "libs/features/auth/auth-domain/src/lib/auth-domain.ts",
-          "hash": "12694783947354851074"
-        },
-        {
-          "file": "libs/features/auth/auth-domain/tsconfig.json",
-          "hash": "7846400365888195640"
-        },
-        {
-          "file": "libs/features/auth/auth-domain/tsconfig.lib.json",
-          "hash": "2503771511583204286"
-        },
-        {
-          "file": "libs/features/auth/auth-domain/tsconfig.spec.json",
-          "hash": "11025137705399368292"
-        }
-      ],
-      "core-presentation": [
-        {
-          "file": "libs/core/core-presentation/README.md",
-          "hash": "12865540648597543524"
-        },
-        {
-          "file": "libs/core/core-presentation/eslint.config.mjs",
-          "hash": "13077732461255121335",
-          "deps": [
-            [
-              "npm:jsonc-eslint-parser",
-              "dynamic"
-            ]
-          ]
-        },
-        {
-          "file": "libs/core/core-presentation/jest.config.cts",
-          "hash": "3136071654421240518"
-        },
-        {
-          "file": "libs/core/core-presentation/package.json",
-          "hash": "7053448818269188949"
-        },
-        {
-          "file": "libs/core/core-presentation/project.json",
-          "hash": "16210365545203171452"
-        },
-        {
-          "file": "libs/core/core-presentation/src/index.ts",
-          "hash": "17812998136137508372"
-        },
-        {
-          "file": "libs/core/core-presentation/src/lib/core-presentation.spec.ts",
-          "hash": "16374407087926160672"
-        },
-        {
-          "file": "libs/core/core-presentation/src/lib/core-presentation.ts",
-          "hash": "14799195629364487899"
-        },
-        {
-          "file": "libs/core/core-presentation/tsconfig.json",
-          "hash": "9505886339790543345"
-        },
-        {
-          "file": "libs/core/core-presentation/tsconfig.lib.json",
-          "hash": "12703045691091751756"
-        },
-        {
-          "file": "libs/core/core-presentation/tsconfig.spec.json",
+          "file": "libs/core/core-infra/tsconfig.spec.json",
           "hash": "8313901627687878027"
         }
       ],
@@ -346,22 +209,329 @@
           ]
         }
       ],
+      "auth-data": [
+        {
+          "file": "libs/features/auth/auth-data/README.md",
+          "hash": "1053283003248473564"
+        },
+        {
+          "file": "libs/features/auth/auth-data/eslint.config.mjs",
+          "hash": "13414854069112035255",
+          "deps": [
+            [
+              "npm:jsonc-eslint-parser",
+              "dynamic"
+            ]
+          ]
+        },
+        {
+          "file": "libs/features/auth/auth-data/jest.config.cts",
+          "hash": "9975554885813191821"
+        },
+        {
+          "file": "libs/features/auth/auth-data/package.json",
+          "hash": "12302250838177014500"
+        },
+        {
+          "file": "libs/features/auth/auth-data/project.json",
+          "hash": "13296779935673407617"
+        },
+        {
+          "file": "libs/features/auth/auth-data/src/index.ts",
+          "hash": "16421574116101022941"
+        },
+        {
+          "file": "libs/features/auth/auth-data/src/lib/repository/index.ts",
+          "hash": "14398221059551733588"
+        },
+        {
+          "file": "libs/features/auth/auth-data/src/lib/service/index.ts",
+          "hash": "14398221059551733588"
+        },
+        {
+          "file": "libs/features/auth/auth-data/tsconfig.json",
+          "hash": "7846400365888195640"
+        },
+        {
+          "file": "libs/features/auth/auth-data/tsconfig.lib.json",
+          "hash": "2503771511583204286"
+        },
+        {
+          "file": "libs/features/auth/auth-data/tsconfig.spec.json",
+          "hash": "11025137705399368292"
+        }
+      ],
+      "core-presentation": [
+        {
+          "file": "libs/core/core-presentation/README.md",
+          "hash": "12865540648597543524"
+        },
+        {
+          "file": "libs/core/core-presentation/eslint.config.mjs",
+          "hash": "13077732461255121335",
+          "deps": [
+            [
+              "npm:jsonc-eslint-parser",
+              "dynamic"
+            ]
+          ]
+        },
+        {
+          "file": "libs/core/core-presentation/jest.config.cts",
+          "hash": "3136071654421240518"
+        },
+        {
+          "file": "libs/core/core-presentation/package.json",
+          "hash": "7053448818269188949"
+        },
+        {
+          "file": "libs/core/core-presentation/project.json",
+          "hash": "16210365545203171452"
+        },
+        {
+          "file": "libs/core/core-presentation/src/index.ts",
+          "hash": "9506150953924263780"
+        },
+        {
+          "file": "libs/core/core-presentation/src/lib/http/index.ts",
+          "hash": "14286608496545776977"
+        },
+        {
+          "file": "libs/core/core-presentation/src/lib/index.ts",
+          "hash": "8472907176130423545"
+        },
+        {
+          "file": "libs/core/core-presentation/src/lib/serialization/index.ts",
+          "hash": "11569854548494431613"
+        },
+        {
+          "file": "libs/core/core-presentation/tsconfig.json",
+          "hash": "9505886339790543345"
+        },
+        {
+          "file": "libs/core/core-presentation/tsconfig.lib.json",
+          "hash": "12703045691091751756"
+        },
+        {
+          "file": "libs/core/core-presentation/tsconfig.spec.json",
+          "hash": "8313901627687878027"
+        }
+      ],
+      "user-presentation": [
+        {
+          "file": "libs/features/user/user-presentation/README.md",
+          "hash": "7194929404206282916"
+        },
+        {
+          "file": "libs/features/user/user-presentation/eslint.config.mjs",
+          "hash": "13414854069112035255",
+          "deps": [
+            [
+              "npm:jsonc-eslint-parser",
+              "dynamic"
+            ]
+          ]
+        },
+        {
+          "file": "libs/features/user/user-presentation/jest.config.cts",
+          "hash": "4538694084624601721"
+        },
+        {
+          "file": "libs/features/user/user-presentation/package.json",
+          "hash": "8475255510498133917"
+        },
+        {
+          "file": "libs/features/user/user-presentation/project.json",
+          "hash": "4747996504713016080"
+        },
+        {
+          "file": "libs/features/user/user-presentation/src/index.ts",
+          "hash": "2189780915740319255"
+        },
+        {
+          "file": "libs/features/user/user-presentation/src/lib/http/controller/index.ts",
+          "hash": "14398221059551733588"
+        },
+        {
+          "file": "libs/features/user/user-presentation/src/lib/http/dto/index.ts",
+          "hash": "14398221059551733588"
+        },
+        {
+          "file": "libs/features/user/user-presentation/src/lib/http/index.ts",
+          "hash": "1255587904612458631"
+        },
+        {
+          "file": "libs/features/user/user-presentation/tsconfig.json",
+          "hash": "7846400365888195640"
+        },
+        {
+          "file": "libs/features/user/user-presentation/tsconfig.lib.json",
+          "hash": "2503771511583204286"
+        },
+        {
+          "file": "libs/features/user/user-presentation/tsconfig.spec.json",
+          "hash": "11025137705399368292"
+        }
+      ],
+      "user-data": [
+        {
+          "file": "libs/features/user/user-data/README.md",
+          "hash": "174718511202455207"
+        },
+        {
+          "file": "libs/features/user/user-data/eslint.config.mjs",
+          "hash": "13414854069112035255",
+          "deps": [
+            [
+              "npm:jsonc-eslint-parser",
+              "dynamic"
+            ]
+          ]
+        },
+        {
+          "file": "libs/features/user/user-data/jest.config.cts",
+          "hash": "15956251691696849621"
+        },
+        {
+          "file": "libs/features/user/user-data/package.json",
+          "hash": "1252394845336548767"
+        },
+        {
+          "file": "libs/features/user/user-data/project.json",
+          "hash": "10049998178376583878"
+        },
+        {
+          "file": "libs/features/user/user-data/src/index.ts",
+          "hash": "12297729290309442180"
+        },
+        {
+          "file": "libs/features/user/user-data/src/lib/entity/index.ts",
+          "hash": "14398221059551733588"
+        },
+        {
+          "file": "libs/features/user/user-data/src/lib/mapper/index.ts",
+          "hash": "14398221059551733588"
+        },
+        {
+          "file": "libs/features/user/user-data/src/lib/repository/index.ts",
+          "hash": "14398221059551733588"
+        },
+        {
+          "file": "libs/features/user/user-data/src/lib/service/index.ts",
+          "hash": "14398221059551733588"
+        },
+        {
+          "file": "libs/features/user/user-data/tsconfig.json",
+          "hash": "7846400365888195640"
+        },
+        {
+          "file": "libs/features/user/user-data/tsconfig.lib.json",
+          "hash": "2503771511583204286"
+        },
+        {
+          "file": "libs/features/user/user-data/tsconfig.spec.json",
+          "hash": "11025137705399368292"
+        }
+      ],
+      "user-domain": [
+        {
+          "file": "libs/features/user/user-domain/README.md",
+          "hash": "16106224448369388102"
+        },
+        {
+          "file": "libs/features/user/user-domain/eslint.config.mjs",
+          "hash": "13414854069112035255",
+          "deps": [
+            [
+              "npm:jsonc-eslint-parser",
+              "dynamic"
+            ]
+          ]
+        },
+        {
+          "file": "libs/features/user/user-domain/jest.config.cts",
+          "hash": "16103463127394118717"
+        },
+        {
+          "file": "libs/features/user/user-domain/package.json",
+          "hash": "12178862743027905964"
+        },
+        {
+          "file": "libs/features/user/user-domain/project.json",
+          "hash": "14362428092014752572"
+        },
+        {
+          "file": "libs/features/user/user-domain/src/index.ts",
+          "hash": "9648956649603694257"
+        },
+        {
+          "file": "libs/features/user/user-domain/src/lib/entity/index.ts",
+          "hash": "3246168190568308039"
+        },
+        {
+          "file": "libs/features/user/user-domain/src/lib/entity/user.entity.ts",
+          "hash": "14648356013527001234",
+          "deps": [
+            "core-domain"
+          ]
+        },
+        {
+          "file": "libs/features/user/user-domain/src/lib/port/index.ts",
+          "hash": "14398221059551733588"
+        },
+        {
+          "file": "libs/features/user/user-domain/src/lib/use-case/index.ts",
+          "hash": "14398221059551733588"
+        },
+        {
+          "file": "libs/features/user/user-domain/src/lib/value-object/index.ts",
+          "hash": "14398221059551733588"
+        },
+        {
+          "file": "libs/features/user/user-domain/tsconfig.json",
+          "hash": "7846400365888195640"
+        },
+        {
+          "file": "libs/features/user/user-domain/tsconfig.lib.json",
+          "hash": "2503771511583204286"
+        },
+        {
+          "file": "libs/features/user/user-domain/tsconfig.spec.json",
+          "hash": "11025137705399368292"
+        }
+      ],
       "backend": [
+        {
+          "file": ".nx/cache/cloud/verify.lock",
+          "hash": "5250106325425761102"
+        },
+        {
+          "file": ".nx/cache/terminalOutputs/8993469639241654299",
+          "hash": "13428186898413930307"
+        },
+        {
+          "file": ".nx/workspace-data/1578663E-3651-5914-B8DC-0EFBDD6F8263.db-shm",
+          "hash": "2331858628160423333"
+        },
+        {
+          "file": ".nx/workspace-data/1578663E-3651-5914-B8DC-0EFBDD6F8263.db-wal",
+          "hash": "17994787468764524771"
+        },
         {
           "file": ".nx/workspace-data/d/server-process.json",
           "hash": "8873604354867372021"
         },
         {
           "file": ".nx/workspace-data/eslint-2654242865465226088.hash",
-          "hash": "137279159121557468"
+          "hash": "3429007161271050682"
         },
         {
           "file": ".nx/workspace-data/file-map.json",
-          "hash": "966007800045046528"
+          "hash": "10560837807292607132"
         },
         {
           "file": ".nx/workspace-data/jest-7930610538513362720.hash",
-          "hash": "16460432787470583090"
+          "hash": "3634230131535743417"
         },
         {
           "file": ".nx/workspace-data/lockfile-nodes.hash",
@@ -369,7 +539,7 @@
         },
         {
           "file": ".nx/workspace-data/nx_files.nxt",
-          "hash": "4498681422222006691"
+          "hash": "1198006512605965984"
         },
         {
           "file": ".nx/workspace-data/parsed-lock-file.nodes.json",
@@ -377,11 +547,11 @@
         },
         {
           "file": ".nx/workspace-data/project-graph.json",
-          "hash": "5643838243883852574"
+          "hash": "10180708188735567144"
         },
         {
           "file": ".nx/workspace-data/source-maps.json",
-          "hash": "5507866450750092579"
+          "hash": "7391356235706136014"
         },
         {
           "file": ".nx/workspace-data/webpack-7566275343909617285.hash",
@@ -435,16 +605,16 @@
         },
         {
           "file": "tsconfig.base.json",
-          "hash": "4804635774051550121"
+          "hash": "9204588700212163027"
         }
       ],
-      "auth-data": [
+      "auth-domain": [
         {
-          "file": "libs/features/auth/auth-data/README.md",
-          "hash": "1053283003248473564"
+          "file": "libs/features/auth/auth-domain/README.md",
+          "hash": "9862387123540394343"
         },
         {
-          "file": "libs/features/auth/auth-data/eslint.config.mjs",
+          "file": "libs/features/auth/auth-domain/eslint.config.mjs",
           "hash": "13414854069112035255",
           "deps": [
             [
@@ -454,143 +624,54 @@
           ]
         },
         {
-          "file": "libs/features/auth/auth-data/jest.config.cts",
-          "hash": "9975554885813191821"
+          "file": "libs/features/auth/auth-domain/jest.config.cts",
+          "hash": "17702923656579297762"
         },
         {
-          "file": "libs/features/auth/auth-data/package.json",
-          "hash": "12302250838177014500"
+          "file": "libs/features/auth/auth-domain/package.json",
+          "hash": "12786347343765927446"
         },
         {
-          "file": "libs/features/auth/auth-data/project.json",
-          "hash": "13296779935673407617"
+          "file": "libs/features/auth/auth-domain/project.json",
+          "hash": "11718043669215817633"
         },
         {
-          "file": "libs/features/auth/auth-data/src/index.ts",
-          "hash": "7783750108414318714"
+          "file": "libs/features/auth/auth-domain/src/index.ts",
+          "hash": "11313351081597893704"
         },
         {
-          "file": "libs/features/auth/auth-data/src/lib/auth-data.spec.ts",
-          "hash": "3378773300646268655"
+          "file": "libs/features/auth/auth-domain/src/lib/entity/index.ts",
+          "hash": "14398221059551733588"
         },
         {
-          "file": "libs/features/auth/auth-data/src/lib/auth-data.ts",
-          "hash": "6867770622284039139"
+          "file": "libs/features/auth/auth-domain/src/lib/model/index.ts",
+          "hash": "14398221059551733588"
         },
         {
-          "file": "libs/features/auth/auth-data/tsconfig.json",
-          "hash": "7846400365888195640"
+          "file": "libs/features/auth/auth-domain/src/lib/port/index.ts",
+          "hash": "14398221059551733588"
         },
         {
-          "file": "libs/features/auth/auth-data/tsconfig.lib.json",
-          "hash": "2503771511583204286"
+          "file": "libs/features/auth/auth-domain/src/lib/use-case/index.ts",
+          "hash": "17858522515272105969"
         },
         {
-          "file": "libs/features/auth/auth-data/tsconfig.spec.json",
-          "hash": "11025137705399368292"
-        }
-      ],
-      "core-infra": [
-        {
-          "file": "libs/core/core-infra/README.md",
-          "hash": "17232539776690414449"
-        },
-        {
-          "file": "libs/core/core-infra/eslint.config.mjs",
-          "hash": "13077732461255121335",
+          "file": "libs/features/auth/auth-domain/src/lib/use-case/login.use-case.ts",
+          "hash": "9261481732487820323",
           "deps": [
-            [
-              "npm:jsonc-eslint-parser",
-              "dynamic"
-            ]
+            "core-application"
           ]
         },
         {
-          "file": "libs/core/core-infra/jest.config.cts",
-          "hash": "2741216860719881852"
-        },
-        {
-          "file": "libs/core/core-infra/package.json",
-          "hash": "922624168840535575"
-        },
-        {
-          "file": "libs/core/core-infra/project.json",
-          "hash": "200441266504960449"
-        },
-        {
-          "file": "libs/core/core-infra/src/index.ts",
-          "hash": "6850176010684421645"
-        },
-        {
-          "file": "libs/core/core-infra/src/lib/core-infra.spec.ts",
-          "hash": "7585917193162975583"
-        },
-        {
-          "file": "libs/core/core-infra/src/lib/core-infra.ts",
-          "hash": "12990433746574064446"
-        },
-        {
-          "file": "libs/core/core-infra/tsconfig.json",
-          "hash": "9505886339790543345"
-        },
-        {
-          "file": "libs/core/core-infra/tsconfig.lib.json",
-          "hash": "12703045691091751756"
-        },
-        {
-          "file": "libs/core/core-infra/tsconfig.spec.json",
-          "hash": "8313901627687878027"
-        }
-      ],
-      "user-data": [
-        {
-          "file": "libs/features/user/user-data/README.md",
-          "hash": "174718511202455207"
-        },
-        {
-          "file": "libs/features/user/user-data/eslint.config.mjs",
-          "hash": "13414854069112035255",
-          "deps": [
-            [
-              "npm:jsonc-eslint-parser",
-              "dynamic"
-            ]
-          ]
-        },
-        {
-          "file": "libs/features/user/user-data/jest.config.cts",
-          "hash": "15956251691696849621"
-        },
-        {
-          "file": "libs/features/user/user-data/package.json",
-          "hash": "1252394845336548767"
-        },
-        {
-          "file": "libs/features/user/user-data/project.json",
-          "hash": "10049998178376583878"
-        },
-        {
-          "file": "libs/features/user/user-data/src/index.ts",
-          "hash": "272967726518082552"
-        },
-        {
-          "file": "libs/features/user/user-data/src/lib/user-data.spec.ts",
-          "hash": "8898098046248523493"
-        },
-        {
-          "file": "libs/features/user/user-data/src/lib/user-data.ts",
-          "hash": "687798117304510613"
-        },
-        {
-          "file": "libs/features/user/user-data/tsconfig.json",
+          "file": "libs/features/auth/auth-domain/tsconfig.json",
           "hash": "7846400365888195640"
         },
         {
-          "file": "libs/features/user/user-data/tsconfig.lib.json",
+          "file": "libs/features/auth/auth-domain/tsconfig.lib.json",
           "hash": "2503771511583204286"
         },
         {
-          "file": "libs/features/user/user-data/tsconfig.spec.json",
+          "file": "libs/features/auth/auth-domain/tsconfig.spec.json",
           "hash": "11025137705399368292"
         }
       ],
@@ -623,15 +704,19 @@
         },
         {
           "file": "libs/features/auth/auth-presentation/src/index.ts",
-          "hash": "359298465210867496"
+          "hash": "2189780915740319255"
         },
         {
-          "file": "libs/features/auth/auth-presentation/src/lib/auth-presentation.spec.ts",
-          "hash": "15482317371776399916"
+          "file": "libs/features/auth/auth-presentation/src/lib/http/controller/index.ts",
+          "hash": "14398221059551733588"
         },
         {
-          "file": "libs/features/auth/auth-presentation/src/lib/auth-presentation.ts",
-          "hash": "6301660900716265340"
+          "file": "libs/features/auth/auth-presentation/src/lib/http/dto/index.ts",
+          "hash": "14398221059551733588"
+        },
+        {
+          "file": "libs/features/auth/auth-presentation/src/lib/http/index.ts",
+          "hash": "1255587904612458631"
         },
         {
           "file": "libs/features/auth/auth-presentation/tsconfig.json",
@@ -646,14 +731,14 @@
           "hash": "11025137705399368292"
         }
       ],
-      "user-domain": [
+      "core-application": [
         {
-          "file": "libs/features/user/user-domain/README.md",
-          "hash": "16106224448369388102"
+          "file": "libs/core/core-application/README.md",
+          "hash": "6997262312396806267"
         },
         {
-          "file": "libs/features/user/user-domain/eslint.config.mjs",
-          "hash": "13414854069112035255",
+          "file": "libs/core/core-application/eslint.config.mjs",
+          "hash": "13077732461255121335",
           "deps": [
             [
               "npm:jsonc-eslint-parser",
@@ -662,40 +747,166 @@
           ]
         },
         {
-          "file": "libs/features/user/user-domain/jest.config.cts",
-          "hash": "16103463127394118717"
+          "file": "libs/core/core-application/jest.config.cts",
+          "hash": "13983424385312563289"
         },
         {
-          "file": "libs/features/user/user-domain/package.json",
-          "hash": "12178862743027905964"
+          "file": "libs/core/core-application/package.json",
+          "hash": "1273651375074975844"
         },
         {
-          "file": "libs/features/user/user-domain/project.json",
-          "hash": "14362428092014752572"
+          "file": "libs/core/core-application/project.json",
+          "hash": "15095500743050242456"
         },
         {
-          "file": "libs/features/user/user-domain/src/index.ts",
-          "hash": "6016998104642232647"
+          "file": "libs/core/core-application/src/index.ts",
+          "hash": "10842564683751128294"
         },
         {
-          "file": "libs/features/user/user-domain/src/lib/user-domain.spec.ts",
-          "hash": "2533384014689749767"
+          "file": "libs/core/core-application/src/lib/dto/index.ts",
+          "hash": "14398221059551733588"
         },
         {
-          "file": "libs/features/user/user-domain/src/lib/user-domain.ts",
-          "hash": "10893102836721213500"
+          "file": "libs/core/core-application/src/lib/index.ts",
+          "hash": "12552020818965976380"
         },
         {
-          "file": "libs/features/user/user-domain/tsconfig.json",
-          "hash": "7846400365888195640"
+          "file": "libs/core/core-application/src/lib/port/index.ts",
+          "hash": "14398221059551733588"
         },
         {
-          "file": "libs/features/user/user-domain/tsconfig.lib.json",
-          "hash": "2503771511583204286"
+          "file": "libs/core/core-application/src/lib/use-case/index.ts",
+          "hash": "3975655217546049221"
         },
         {
-          "file": "libs/features/user/user-domain/tsconfig.spec.json",
-          "hash": "11025137705399368292"
+          "file": "libs/core/core-application/src/lib/use-case/use-case.protocol.ts",
+          "hash": "3355967713796040262"
+        },
+        {
+          "file": "libs/core/core-application/tsconfig.json",
+          "hash": "9505886339790543345"
+        },
+        {
+          "file": "libs/core/core-application/tsconfig.lib.json",
+          "hash": "12703045691091751756"
+        },
+        {
+          "file": "libs/core/core-application/tsconfig.spec.json",
+          "hash": "8313901627687878027"
+        }
+      ],
+      "core-domain": [
+        {
+          "file": "libs/core/core-domain/README.md",
+          "hash": "7136361330093239997"
+        },
+        {
+          "file": "libs/core/core-domain/eslint.config.mjs",
+          "hash": "13077732461255121335",
+          "deps": [
+            [
+              "npm:jsonc-eslint-parser",
+              "dynamic"
+            ]
+          ]
+        },
+        {
+          "file": "libs/core/core-domain/jest.config.cts",
+          "hash": "9898175222968695469"
+        },
+        {
+          "file": "libs/core/core-domain/package.json",
+          "hash": "6285377744369852712"
+        },
+        {
+          "file": "libs/core/core-domain/project.json",
+          "hash": "16513866697267916442"
+        },
+        {
+          "file": "libs/core/core-domain/src/index.ts",
+          "hash": "8278355066998390484"
+        },
+        {
+          "file": "libs/core/core-domain/src/lib/common/base.entity.ts",
+          "hash": "12644275562723089899"
+        },
+        {
+          "file": "libs/core/core-domain/src/lib/common/index.ts",
+          "hash": "774478344925256089"
+        },
+        {
+          "file": "libs/core/core-domain/src/lib/error/index.ts",
+          "hash": "14398221059551733588"
+        },
+        {
+          "file": "libs/core/core-domain/src/lib/index.ts",
+          "hash": "2769611998694749672"
+        },
+        {
+          "file": "libs/core/core-domain/src/lib/logging/index.ts",
+          "hash": "14398221059551733588"
+        },
+        {
+          "file": "libs/core/core-domain/src/lib/value-object/index.ts",
+          "hash": "2421757592223746142"
+        },
+        {
+          "file": "libs/core/core-domain/tsconfig.json",
+          "hash": "9505886339790543345"
+        },
+        {
+          "file": "libs/core/core-domain/tsconfig.lib.json",
+          "hash": "12703045691091751756"
+        },
+        {
+          "file": "libs/core/core-domain/tsconfig.spec.json",
+          "hash": "8313901627687878027"
+        }
+      ],
+      "nx-cloud-client-bundle": [
+        {
+          "file": ".nx/cache/cloud/2512.22.1/index.js",
+          "hash": "14447051747180507832"
+        },
+        {
+          "file": ".nx/cache/cloud/2512.22.1/lib/core/commands/fix-ci/utilities-mcp-server.js",
+          "hash": "9217702733998662720"
+        },
+        {
+          "file": ".nx/cache/cloud/2512.22.1/lib/daemon/process-run-end.js",
+          "hash": "9830576845966796501"
+        },
+        {
+          "file": ".nx/cache/cloud/2512.22.1/lib/heartbeat/background-process.js",
+          "hash": "2827039685446528514",
+          "deps": [
+            [
+              "npm:resolve",
+              "dynamic"
+            ]
+          ]
+        },
+        {
+          "file": ".nx/cache/cloud/2512.22.1/package.json",
+          "hash": "8861600743439287022",
+          "deps": [
+            "npm:axios",
+            "npm:enquirer",
+            "npm:dotenv",
+            "npm:node-machine-id",
+            "npm:strip-json-comments",
+            "npm:chalk",
+            "npm:yargs-parser",
+            "npm:fs-extra"
+          ]
+        },
+        {
+          "file": ".nx/cache/cloud/2512.22.1/static/login-end.html",
+          "hash": "14401312781970365252"
+        },
+        {
+          "file": ".nx/cache/cloud/2512.22.1/static/login-start.html",
+          "hash": "1860970854146374048"
         }
       ]
     }
