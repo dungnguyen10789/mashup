@@ -1,0 +1,7 @@
+**/output/**
+
+# Xcode
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.moved-aside

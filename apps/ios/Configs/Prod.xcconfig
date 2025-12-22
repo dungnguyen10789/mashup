@@ -1,0 +1,7 @@
+#include "Base.xcconfig"
+
+PRODUCT_BUNDLE_IDENTIFIER = vn.dna.mashup
+APP_DISPLAY_NAME = Mashup
+APP_ENV = production
+
+DEEPLINK_PREFIX = mashup
