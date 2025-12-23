@@ -1,1 +1,2 @@
-export default 1
+export * from './user.mapper';
+export * from './password.mapper';

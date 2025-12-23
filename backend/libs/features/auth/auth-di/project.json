@@ -1,0 +1,21 @@
+{
+  "name": "auth-di",
+  "$schema": "../../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/features/auth/auth-di/src",
+  "projectType": "library",
+  "tags": ["scope:auth", "layer:di"],
+  "targets": {
+    "build": {
+      "executor": "@nx/esbuild:esbuild",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/features/auth/auth-di",
+        "main": "libs/features/auth/auth-di/src/index.ts",
+        "tsConfig": "libs/features/auth/auth-di/tsconfig.lib.json",
+        "assets": ["libs/features/auth/auth-di/*.md"],
+        "format": ["cjs"],
+        "generatePackageJson": true
+      }
+    }
+  }
+}

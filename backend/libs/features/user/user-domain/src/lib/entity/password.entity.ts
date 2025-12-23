@@ -1,5 +1,4 @@
-import { BaseEntity } from '@core-domain';
-import { UserId, PasswordHash } from '@core-domain';
+import { BaseEntity , PasswordHash, UserId } from '@core-domain';
 
 // Domain representation of a user's password record.
 // Does not know about ORM, HTTP, or NestJS.

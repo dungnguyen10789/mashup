@@ -1,1 +1,1 @@
-export * from './use-case.protocol';
+export default 1

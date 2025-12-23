@@ -1,5 +1,4 @@
-import { BaseEntity } from '@core-domain';
-import { UserId, Email } from '@core-domain';
+import { BaseEntity , Email, UserId } from '@core-domain';
 
 export enum Gender {
   Male = 0,

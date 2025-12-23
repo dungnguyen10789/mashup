@@ -1,1 +1,2 @@
-export default 1
+export * from './user-repository.protocol';
+export * from './password-repository.protocol';

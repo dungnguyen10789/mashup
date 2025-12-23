@@ -1,1 +1,1 @@
-export default 1
+export * from './jwt-token.service';

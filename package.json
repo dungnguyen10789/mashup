@@ -1,6 +1,7 @@
 {
   "name": "root",
   "scripts": {
+    "lint": "cd ./backend && pnpm eslint .",
     "dev": "cd ./backend && nx serve api-gateway"
   }
 }

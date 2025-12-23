@@ -22,7 +22,7 @@ export class PasswordOrmEntity {
   @Index('IDX_PASSWORD_USER_ID')
   user!: UserOrmEntity;
 
-  @Column({ name: 'hash' })
+  @Column({ name: 'password_hash' })
   hash!: string;
 
   @Column({ name: 'created_at', type: 'timestamp' })
