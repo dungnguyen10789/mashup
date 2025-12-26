@@ -1,10 +1,11 @@
 import { Module } from '@nestjs/common';
+import { APP_GUARD } from '@nestjs/core';
 import { TypeOrmModule } from '@nestjs/typeorm';
-import { JwtTokenService , RefreshTokenOrmEntity , RefreshTokenRepository } from '@auth-data';
+import { JwtTokenService, RefreshTokenOrmEntity, RefreshTokenRepository } from '@auth-data';
 import { LoginUseCase } from '@auth-domain';
-import { AuthController } from '@auth-presentation';
+import { AuthController, AuthGuard } from '@auth-presentation';
 import { BcryptHashService, EnvService, TypeOrmTransactionManager } from '@core-infra';
-import { PasswordOrmEntity, PasswordRepository , UserOrmEntity, UserRepository } from '@user-data';
+import { PasswordOrmEntity, PasswordRepository, UserOrmEntity, UserRepository } from '@user-data';
 
 @Module({
   imports: [
@@ -16,16 +17,16 @@ import { PasswordOrmEntity, PasswordRepository , UserOrmEntity, UserRepository }
   ],
   controllers: [AuthController],
   providers: [
-    // Assembled use case
+    // Use case
     {
       provide: LoginUseCase,
       useFactory: (
-        userRepo,
-        passwordRepo,
-        hashService,
-        tokenService,
-        refreshTokenRepo,
-        txManager,
+        userRepo: UserRepository,
+        passwordRepo: PasswordRepository,
+        hashService: BcryptHashService,
+        tokenService: JwtTokenService,
+        refreshTokenRepo: RefreshTokenRepository,
+        txManager: TypeOrmTransactionManager,
       ) =>
         new LoginUseCase(
           userRepo,
@@ -36,31 +37,35 @@ import { PasswordOrmEntity, PasswordRepository , UserOrmEntity, UserRepository }
           txManager,
         ),
       inject: [
-        'UserRepositoryProtocol',
-        'PasswordRepositoryProtocol',
-        'HashServiceProtocol',
-        'TokenServiceProtocol',
-        'RefreshTokenRepositoryProtocol',
-        'TransactionManagerProtocol',
+        UserRepository,
+        PasswordRepository,
+        BcryptHashService,
+        JwtTokenService,
+        RefreshTokenRepository,
+        TypeOrmTransactionManager,
       ],
     },
-    // User + password repos
+
+    // Repos & services dùng class-based DI
     UserRepository,
     PasswordRepository,
     RefreshTokenRepository,
-    // Hash + token + transaction manager
+
     BcryptHashService,
     JwtTokenService,
     TypeOrmTransactionManager,
+
     EnvService,
-    // Interface-based injection tokens (optional, for clarity)
+
     { provide: 'EnvServiceProtocol', useExisting: EnvService },
-    { provide: 'UserRepositoryProtocol', useExisting: UserRepository },
-    { provide: 'PasswordRepositoryProtocol', useExisting: PasswordRepository },
-    { provide: 'RefreshTokenRepositoryProtocol', useExisting: RefreshTokenRepository },
-    { provide: 'HashServiceProtocol', useExisting: BcryptHashService },
     { provide: 'TokenServiceProtocol', useExisting: JwtTokenService },
-    { provide: 'TransactionManagerProtocol', useExisting: TypeOrmTransactionManager },
+
+    AuthGuard,
+    {
+      provide: APP_GUARD,
+      useClass: AuthGuard,
+    },
   ],
+  exports: [],
 })
 export class AuthModule {}

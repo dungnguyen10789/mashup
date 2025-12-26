@@ -1,10 +1,15 @@
-import { Module } from '@nestjs/common';
+import { MiddlewareConsumer, Module, NestModule } from '@nestjs/common';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { APP_INTERCEPTOR } from '@nestjs/core';
 import { TypeOrmModule, TypeOrmModuleOptions } from '@nestjs/typeorm';
 import { AuthModule } from '@auth-di';
 import { EnvService, TypeOrmTransactionManager } from '@core-infra';
-import { BaseHeadersInterceptor } from '@core-presentation';
+import {
+  BaseHeadersInterceptor,
+  RateLimitInterceptor,
+  RequestTrackingMiddleware,
+  ResponseInterceptor,
+} from '@core-presentation';
 
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
@@ -39,10 +44,23 @@ import { AppService } from './app.service';
     AppService,
     EnvService,
     TypeOrmTransactionManager,
+    // Global interceptors
     {
       provide: APP_INTERCEPTOR,
       useClass: BaseHeadersInterceptor,
     },
+    {
+      provide: APP_INTERCEPTOR,
+      useClass: ResponseInterceptor,
+    },
+    {
+      provide: APP_INTERCEPTOR,
+      useClass: RateLimitInterceptor,
+    },
   ],
 })
-export class AppModule {}
+export class AppModule implements NestModule {
+  configure(consumer: MiddlewareConsumer) {
+    consumer.apply(RequestTrackingMiddleware).forRoutes('*');
+  }
+}

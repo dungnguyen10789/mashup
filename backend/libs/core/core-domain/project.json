@@ -13,8 +13,7 @@
         "main": "libs/core/core-domain/src/index.ts",
         "tsConfig": "libs/core/core-domain/tsconfig.lib.json",
         "assets": ["libs/core/core-domain/*.md"],
-        "format": ["cjs"],
-        "generatePackageJson": true
+        "format": ["cjs"]
       }
     }
   }

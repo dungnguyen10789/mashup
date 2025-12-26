@@ -13,8 +13,7 @@
         "main": "libs/features/user/user-domain/src/index.ts",
         "tsConfig": "libs/features/user/user-domain/tsconfig.lib.json",
         "assets": ["libs/features/user/user-domain/*.md"],
-        "format": ["cjs"],
-        "generatePackageJson": true
+        "format": ["cjs"]
       }
     }
   }

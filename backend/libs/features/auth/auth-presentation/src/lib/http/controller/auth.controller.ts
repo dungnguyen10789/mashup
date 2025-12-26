@@ -2,7 +2,7 @@ import { Body, Controller, Post, Req } from '@nestjs/common';
 import { LoginUseCase } from '@auth-domain';
 import { Request } from 'express';
 
-import { LoginRequestDto, LoginResponseDto } from '../dto/login.dto';
+import { LoginRequestDto, LoginResponseDto } from '../dto';
 
 @Controller('auth')
 export class AuthController {

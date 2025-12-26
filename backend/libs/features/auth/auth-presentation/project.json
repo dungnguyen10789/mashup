@@ -13,8 +13,7 @@
         "main": "libs/features/auth/auth-presentation/src/index.ts",
         "tsConfig": "libs/features/auth/auth-presentation/tsconfig.lib.json",
         "assets": ["libs/features/auth/auth-presentation/*.md"],
-        "format": ["cjs"],
-        "generatePackageJson": true
+        "format": ["cjs"]
       }
     }
   }

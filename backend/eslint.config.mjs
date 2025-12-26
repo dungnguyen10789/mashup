@@ -113,18 +113,18 @@ export default [
               position: 'before',
             },
             {
-              pattern: '@auth/**',
-              group: 'internal',
+              pattern: '@auth-/**',
+              group: 'parent',
               position: 'before',
             },
             {
-              pattern: '@core/**',
-              group: 'internal',
+              pattern: '@core-/**',
+              group: 'parent',
               position: 'before',
             },
             {
-              pattern: '@user/**',
-              group: 'internal',
+              pattern: '@user-/**',
+              group: 'parent',
               position: 'before',
             },
             {
